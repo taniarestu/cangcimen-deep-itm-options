@@ -1,0 +1,16 @@
+# runtime state, logs, kill switch - never commit
+*.log
+*state*.json
+*.kill
+KILL*
+__pycache__/
+*.pyc
+
+# secrets - never commit
+.env
+.env.*
+*api-key*
+*apikey*
+*secret*
+*keypair*
+.private/
